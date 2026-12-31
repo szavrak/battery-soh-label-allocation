@@ -1,0 +1,7 @@
+model,version,repository,checkpoint,sha256
+TabPFN2,2,Prior-Labs/TabPFN-v2-reg,tabpfn-v2-regressor.ckpt,2ab5a07d5c41dfe6db9aa7ae106fc6de898326c2765be66505a07e2868c10736
+TabPFN25,2.5,Prior-Labs/tabpfn_2_5,tabpfn-v2.5-regressor-v2.5_default.ckpt,6e0308b7e5f3a8325b798b96d986b2b282c3608b1cda6e2991425a2a261d40b8
+TabPFN26,2.6,Prior-Labs/tabpfn_2_6,tabpfn-v2.6-regressor-v2.6_default.ckpt,c855169116d79d2c957a29107ffc04464555f39aec0eef90c90390f2c2b2008b
+TabPFN3,3,Prior-Labs/tabpfn_3,tabpfn-v3-regressor-v3_default.ckpt,311ce18d97e9533d8585eaadafe040fbdd8070533209ed8696641dadc97a7301
+TabPFN35,3.5,Prior-Labs/tabpfn_3_5,tabpfn-v3.5-20260909.safetensors,ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3
+TabPFN35Fast,3.5 Fast,Prior-Labs/tabpfn_3_5,tabpfn-v3.5-fast-20260909.safetensors,14e0b81285bca7a6d1ef121169f27f651f76dff49cad6c0b8779d5c836018550
